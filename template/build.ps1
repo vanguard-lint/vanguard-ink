@@ -1,4 +1,4 @@
-# Builds the sample deck (dark and light) and the sample report into out/.
+# Builds the sample deck (dark and light), report and mood board into out/.
 $ErrorActionPreference = 'Stop'
 Set-Location $PSScriptRoot
 New-Item -ItemType Directory -Force out | Out-Null
@@ -11,4 +11,6 @@ if ($LASTEXITCODE) { exit $LASTEXITCODE }
 & $typst compile @fontArgs --input mode=light slides.typ out/slides-light.pdf
 if ($LASTEXITCODE) { exit $LASTEXITCODE }
 & $typst compile @fontArgs report.typ out/report.pdf
+if ($LASTEXITCODE) { exit $LASTEXITCODE }
+& $typst compile @fontArgs moodboard.typ out/moodboard.pdf
 exit $LASTEXITCODE

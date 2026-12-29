@@ -26,6 +26,7 @@ To build one file:
 |---|---|
 | `vanguard.typ` | The only file a document imports |
 | `slides.typ`, `report.typ` | Samples to copy |
+| `moodboard.typ` | Mood board and design system on one sheet |
 | `lib/` | Tokens, components, slide layouts, report layout |
 | `assets/` | Product marks and the code highlighting theme |
 | `fonts/` | Overpass and Overpass Mono (SIL Open Font License) |

@@ -7,6 +7,7 @@ watches:
     - "template/lib/**"
     - "template/assets/**"
     - "template/fonts/**"
+    - "template/moodboard.typ"
   review_after: 90d
 bindings:
   - build-samples
@@ -29,6 +30,7 @@ A writer imports one file and gets the Vanguard look. The writer never picks a c
 | `template/lib/components.typ` | blocks shared by both formats |
 | `template/lib/slides.typ` | the 16:9 deck |
 | `template/lib/report.typ` | the A4 report |
+| `template/moodboard.typ` | the mood board and design system, one sheet, 1600 points wide |
 | `template/assets/` | product marks and the code theme |
 | `template/fonts/` | the only fonts a build may use |
 
@@ -50,7 +52,7 @@ A writer imports one file and gets the Vanguard look. The writer never picks a c
 
 ## Verification
 
-`scripts/check.sh` compiles the dark deck, the light deck and the report. A clean compile does not prove layout: whoever changes a size or a spacing looks at every page of the samples before review.
+`scripts/check.sh` compiles the dark deck, the light deck, the report and the mood board. A clean compile does not prove layout: whoever changes a size or a spacing looks at every page of the samples before review.
 
 ## Limits
 

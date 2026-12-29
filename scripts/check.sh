@@ -19,3 +19,4 @@ build() {
 build slides.typ "$out/slides.pdf"
 build --input mode=light slides.typ "$out/slides-light.pdf"
 build report.typ "$out/report.pdf"
+build moodboard.typ "$out/moodboard.pdf"
