@@ -1,0 +1,10 @@
+# vanguard store — vanguard-ink specification configuration
+version: 1
+discovery:
+  include:
+    - "**/*.md"
+bindings:
+  build-samples:
+    cmd: ["sh", "scripts/check.sh"]
+    cwd: "target"
+    timeout: "300s"

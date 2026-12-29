@@ -1,0 +1,11 @@
+# compiler kept on the machine, never in history
+/bin/
+# build output
+/template/out/
+.env
+.env.*
+
+# editor and OS files
+.vscode/
+.idea/
+.DS_Store
