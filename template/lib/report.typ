@@ -135,7 +135,7 @@
   show heading.where(level: 3): it => block(above: 16pt, below: 9pt, sticky: true,
     text(size: 11.5pt, it.body))
 
-  set list(marker: text(fill: t.accent, "▸"), spacing: 1.05em, indent: 2pt)
+  set list(marker: text(fill: t.accent, font: fonts.mono, "▸"), spacing: 1.05em, indent: 2pt)
   set enum(numbering: n => text(fill: t.accent, font: fonts.mono, weight: "bold", str(n)), spacing: 1.05em)
   set table(stroke: (_, y) => (bottom: 0.6pt + t.line), inset: (x: 0.7em, y: 0.65em))
   show table.cell.where(y: 0): set text(weight: "bold")

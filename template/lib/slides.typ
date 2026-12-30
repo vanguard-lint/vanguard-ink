@@ -22,7 +22,7 @@
   set page(..slide-size, margin: _margin, fill: t.bg)
   set text(font: fonts.sans, size: 20pt, fill: t.text, lang: lang, fallback: false)
   set par(leading: 0.8em, spacing: 1.3em)
-  set list(marker: text(fill: t.accent, "▸"), spacing: 1.15em)
+  set list(marker: text(fill: t.accent, font: fonts.mono, "▸"), spacing: 1.15em)
   set enum(numbering: n => text(fill: t.accent, font: fonts.mono, weight: "bold", str(n)), spacing: 1.15em)
   set table(stroke: 0.6pt + t.line)
   show strong: set text(weight: "bold")
