@@ -23,9 +23,9 @@
       "content_hash": "sha256:c00df0c5be324d71df404b16f7037bb771692d84813ecd4e7a3c339b5690c9e9"
     },
     "ink": {
-      "anchor": "ab65c0e3f79d9f65677467efeb68591bd6f1a71d",
-      "observed_at": "2026-12-29T07:20:57Z",
-      "scope_tree_hash": "sha256v2:6da66ed9a6c1f7282429d36ab2e72e42235b8937e2fcdc3c1b8941bc72ded74c",
+      "anchor": "750c15dbb85c1272abb48ce81dc6d87796354349",
+      "observed_at": "2026-12-30T02:53:01Z",
+      "scope_tree_hash": "sha256v2:f91f0e90300617d2813a4ad4fca0d42acae894c6a0124fe263b0805833b9d4cb",
       "scope_file_count": 18,
       "content_hash": "sha256:7a8f0b7664dc2832b0349c14d89af93d1ed88836d2665e76c0625e2f5ba0f0d2"
     },
@@ -37,9 +37,9 @@
       "content_hash": "sha256:38160b3d022d197f9df972d7bc54bc483e6a09753e7b5cdf8fee377eaf5f47b2"
     },
     "report": {
-      "anchor": "5c7c3d78826eb0b82a8c9b99c489f4d7655e9868",
-      "observed_at": "2026-12-29T07:12:29Z",
-      "scope_tree_hash": "sha256v2:c52b5ce0ab257ca0a1a029061cbba28dcdf22de00e457d3e715322732f011557",
+      "anchor": "750c15dbb85c1272abb48ce81dc6d87796354349",
+      "observed_at": "2026-12-30T02:53:01Z",
+      "scope_tree_hash": "sha256v2:918ec0c16c7e6f37722603ebb28977a1a2f301f019e519bc356e012260127fa9",
       "scope_file_count": 1,
       "content_hash": "sha256:76b6898dbc8e89079949307dcd9c979816f3a2510cb76fc6246dfb370c919c80"
     },
@@ -51,9 +51,9 @@
       "content_hash": "sha256:d58c60b470cb1bd52990807d2794c6a2501900a68fb35abec47d0708f0ed1761"
     },
     "slides": {
-      "anchor": "5c7c3d78826eb0b82a8c9b99c489f4d7655e9868",
-      "observed_at": "2026-12-29T07:12:29Z",
-      "scope_tree_hash": "sha256v2:6c2743534fe5f184fadf91310dabe1c778ba5b5d71205f44076790140c6dce3c",
+      "anchor": "750c15dbb85c1272abb48ce81dc6d87796354349",
+      "observed_at": "2026-12-30T02:53:01Z",
+      "scope_tree_hash": "sha256v2:fc08d6209e01d908b88a25f96ff318b4ca708c55cad3ca2bf4a6f64dd696948d",
       "scope_file_count": 1,
       "content_hash": "sha256:c771bee87a552790ae386771fb38d14742567a2bc1e84542c414ceba401a6d56"
     },
